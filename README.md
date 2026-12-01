@@ -1,15 +1,15 @@
 # ジャジバ公式SNS 投稿受け渡しリポジトリ
 
-Claude が作った投稿を、Muse（ちょぱ）が読み取って Meta（Instagram・Threads）に投稿するためのリポジトリです。
+Claude が作った投稿を、Muse（ちょぱ）が読み取って Meta（Instagram・Threads・Facebook ページ）に投稿するためのリポジトリです。
 
 ## 役割
 
 | 担当 | やること |
 |---|---|
-| Claude | 素材の編集・文章とハッシュタグ作成。`posts/` にフォルダを置く。YouTube・TikTok・Facebook などは Postiz から投稿 |
-| Muse（ちょぱ） | `status: "pending"` のフォルダを読み、`scheduled_at` に Instagram・Threads へ投稿。結果を `status` に書き戻す |
+| Claude | 素材の編集・文章とハッシュタグ作成。`posts/` にフォルダを置く。YouTube・TikTok などは Postiz から投稿 |
+| Muse（ちょぱ） | `status: "pending"` のフォルダを読み、`scheduled_at` に Instagram・Threads・Facebook へ投稿。結果を `status` に書き戻す |
 
-Facebook は Muse 側の手続きが終わるまで対象外です（`captions.facebook` は空）。
+Facebook ページも 2026-12-01 から Muse の担当です。`captions` が空の媒体には投稿されません。Muse 側の詳しい動きは [MUSE.md](MUSE.md) を参照。
 
 ## フォルダ
 
