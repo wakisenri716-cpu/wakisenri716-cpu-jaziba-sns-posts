@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍恵那峡（岐阜県恵那市）\n📷 写真：岐阜フォト（gifuphotos.com）\n\n#ジャジバ #岐阜"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://instagram.com/stories/jaziba_trip/4043116342689081373"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list / me が INVALID_VIEWER_CONTEXT (facebook_account_ineligible) を返し、Jazibaのページを特定できなかった。連携中のFacebookアカウントがこの操作に使用できない状態のため、再接続・権限確認が必要。 Threadsはcaptionsが空のため対象外。 なおInstagramストーリーは文面の焼き込みができず画像のみで投稿（編集ツールのフォントが日本語非対応のため。全スタイルで失敗。12/01のテスト投稿も同様に画像のみ）。"
 }
