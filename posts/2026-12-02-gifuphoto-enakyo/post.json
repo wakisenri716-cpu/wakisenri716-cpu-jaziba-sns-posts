@@ -12,5 +12,10 @@
     "threads": "朝霧に包まれる、岐阜・恵那峡。\n鏡のような湖面に、山と空がそのまま映り込みます。\n\n📍恵那峡（岐阜県恵那市）\n📷 写真：岐阜フォト https://gifuphotos.com\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #岐阜",
     "facebook": "朝霧に包まれる、岐阜・恵那峡。\n鏡のような湖面に、山と空がそのまま映り込みます。\n\n📍恵那峡（岐阜県恵那市）\n📷 写真：岐阜フォト https://gifuphotos.com\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #恵那峡 #岐阜 #岐阜観光 #恵那市 #絶景 #国内旅行 #旅行好きな人と繋がりたい"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/p/DgcBuZsDxWH/",
+    "threads": "https://www.threads.com/@jaziba_trip/post/18396755866229126"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list / me が INVALID_VIEWER_CONTEXT (facebook_account_ineligible) を返し、Jazibaのページを特定できなかった。連携中のFacebookアカウントがこの操作に使用できない状態のため、再接続・権限確認が必要。 Instagram・Threadsは投稿済み（Threadsは投稿成功の受領あり。投稿一覧での再読はAPIが空を返したためリンクは未検証）。"
 }
