@@ -14,5 +14,9 @@
     "threads": "岐阜・付知峡。\n透き通った青い水と、岩肌を流れ落ちる滝。\n秋には川沿いの木々が赤く色づきます。\n\n📍付知峡（岐阜県中津川市）\n📷 写真：岐阜フォト https://gifuphotos.com\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #岐阜",
     "facebook": "岐阜・付知峡。\n透き通った青い水と、岩肌を流れ落ちる滝。\n秋には川沿いの木々が赤く色づきます。\n\n📍付知峡（岐阜県中津川市）\n📷 写真：岐阜フォト https://gifuphotos.com\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #付知峡 #岐阜 #岐阜観光 #中津川 #滝 #絶景 #国内旅行 #旅行好きな人と繋がりたい"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/p/Dge5Q5jEzm3/"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった（12/02と同じ接続エラー。再接続・権限確認が必要）。 Threads: 投稿結果が不明。publish-post の実行中にセッションが切断され受領が得られず、再実行は「an equivalent connector write is already running for this request」と拒否された（初回実行は20:01時点でも実行中のまま）。投稿一覧・検索でも確認できず。重複投稿を避けるため再送しない。Threadsへの反映は手動確認が必要。"
 }
