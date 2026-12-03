@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍付知峡（岐阜県中津川市）\n📷 写真：岐阜フォト（gifuphotos.com）\n\n#ジャジバ #岐阜"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://instagram.com/stories/jaziba_trip/17919462423539101"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった（12/02と同じ接続エラー。再接続・権限確認が必要）。 Threadsはcaptionsが空のため対象外。Instagramストーリーは画像のみで投稿（文面の焼き込みは編集ツールのフォントが日本語非対応のため不可）。"
 }
