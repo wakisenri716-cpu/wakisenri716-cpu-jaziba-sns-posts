@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍奥四万湖（群馬県吾妻郡中之条町）\n🎥 映像：ダメリノ空撮チャンネル\n\n#ジャジバ"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/stories/jaziba_trip/4044449553553770375"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった（12/02・12/03・12/04 08:00分と同じ接続エラー。再接続・権限確認が必要）。 Threadsはcaptionsが空のため対象外。Instagramストーリーは画像のみで投稿（文面の焼き込みは編集ツールのフォントが日本語非対応のため不可）。"
 }
