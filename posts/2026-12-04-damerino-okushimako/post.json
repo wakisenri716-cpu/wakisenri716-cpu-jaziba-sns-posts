@@ -11,5 +11,10 @@
     "threads": "山あいに広がる、青い湖。\n群馬・奥四万湖を、ドローンで空から。\n晴れた日は、湖面に山と空がそのまま映り込みます。\n\n📍奥四万湖（群馬県吾妻郡中之条町）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://youtu.be/enmH3s_TnwI\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #絶景",
     "facebook": "山あいに広がる、青い湖。\n群馬・奥四万湖を、ドローンで空から。\n晴れた日は、湖面に山と空がそのまま映り込みます。\n\n📍奥四万湖（群馬県吾妻郡中之条町）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://youtu.be/enmH3s_TnwI\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #奥四万湖 #四万ブルー #四万温泉 #群馬観光 #中之条町 #ドローン空撮 #絶景 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/DggxYnpvz3x/",
+    "threads": "https://www.threads.com/@jaziba_trip/post/17954321073346635"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった（12/02・12/03・12/04 08:00分と同じ接続エラー。再接続・権限確認が必要）。 Threadsは投稿成功の受領あり（post_id 17954321073346635）。ただし投稿一覧・投稿読み取りはこのアカウントで空を返す既知の不具合のため、リンクは未検証。"
 }
