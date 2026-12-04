@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍奥大井湖上駅（静岡県榛原郡川根本町）\n🎥 映像：ダメリノ空撮チャンネル\n\n#ジャジバ"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/stories/jaziba_trip/4044334471574443738"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった（12/02・12/03と同じ接続エラー。再接続・権限確認が必要）。Threadsはcaptionsが空のため対象外。Instagramストーリーは画像のみで投稿（文面の焼き込みは編集ツールのフォントが日本語非対応のため不可）。注意：書き戻しがされていなかったため同ストーリーが2回投稿された（08:57 JST https://www.instagram.com/stories/jaziba_trip/4044334471574443738 と 10:29 JST https://www.instagram.com/stories/jaziba_trip/4044380635745174319）。10:29の分は本チェック実行中のサービス再起動で中断される前に投稿されたもの。"
 }
