@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍知念岬（沖縄県南城市）\n🎥 映像：K.O.D_Project\n\n#ジャジバ"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/stories/jaziba_trip/4045159265710578373"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT（12/02以降継続中の接続エラー）。Instagramは投稿済み（投稿一覧で確認）。Threadsは captions.threads が空のため対象外。"
 }
