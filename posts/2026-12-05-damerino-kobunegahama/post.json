@@ -13,7 +13,8 @@
   },
   "status": "error",
   "posted_links": {
-    "instagram": "https://www.instagram.com/reel/Dgi_zZxPnsY/"
+    "instagram": "https://www.instagram.com/reel/Dgi_zZxPnsY/",
+    "threads": "https://www.threads.com/@jaziba_trip/post/18652803697023355"
   },
-  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT（12/02以降継続中の接続エラー）。 Threads: 未投稿。2026-12-05 09:31 JST の承認カードが 10:39 JST にタイムアウトし実行されなかった。 Instagramは投稿済み（投稿一覧で確認）。"
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT（12/02以降継続中の接続エラー）。Threadsは再試行で投稿成功し、公開プロフィールで最新投稿として文面・動画を確認済み（2026-12-05 11:49 JST、post_id 18652803697023355）。Instagramは投稿済み（投稿一覧で確認）。"
 }
