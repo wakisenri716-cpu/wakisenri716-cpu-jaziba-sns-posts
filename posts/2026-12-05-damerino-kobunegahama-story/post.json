@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍小舟ケ浜（静岡県沼津市）\n🎥 映像：ダメリノ空撮チャンネル\n\n#ジャジバ"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/stories/jaziba_trip/4045076251542528780"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT（12/02以降継続中の接続エラー）。 Instagramは投稿済み（投稿一覧で確認）。"
 }
