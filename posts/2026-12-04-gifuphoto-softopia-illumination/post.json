@@ -14,5 +14,9 @@
     "threads": "岐阜・大垣、ソフトピアジャパンのイルミネーション。\n雪だるまやサンタたちが、冬の夜をにぎやかに照らします。\n\n📍ソフトピアジャパン（岐阜県大垣市）\n📷 写真：岐阜フォト https://gifuphotos.com\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #岐阜",
     "facebook": "岐阜・大垣、ソフトピアジャパンのイルミネーション。\n雪だるまやサンタたちが、冬の夜をにぎやかに照らします。\n\n📍ソフトピアジャパン（岐阜県大垣市）\n📷 写真：岐阜フォト https://gifuphotos.com\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #イルミネーション #ソフトピアジャパン #大垣 #岐阜 #岐阜観光 #クリスマス #冬旅 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/p/DghmoG9j98s/"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった（12/02・12/03・12/04 08:00・12:00分と同じ接続エラー。再接続・権限確認が必要）。 Threads: 未投稿。20:53 JSTの再試行の承認カード（connector-attempt-fd64b5a02）は22:10 JSTにタイムアウトし、実行されなかった。初回実行はサービス再起動で中断され投稿に至らず（20:52 JSTの公開プロフィール確認で未投稿を確認）。Threadsへの投稿は次回チェックでの再試行または手動対応が必要。 Instagramは投稿済み（22:27 JSTの投稿一覧で文面一致を確認）。"
 }
