@@ -11,5 +11,9 @@
     "threads": "沖縄・知念岬。\n岬の先に、青い海がどこまでも広がります。\n\n📍知念岬（沖縄県南城市）\n🎥 映像：K.O.D_Project\nフル動画はこちら → https://youtu.be/gTjvPnM2NJg\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #知念岬",
     "facebook": "沖縄・知念岬。\n岬の先に、青い海がどこまでも広がります。\n\n📍知念岬（沖縄県南城市）\n🎥 映像：K.O.D_Project\nフル動画はこちら → https://youtu.be/gTjvPnM2NJg\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #知念岬 #南城市 #沖縄観光 #沖縄 #絶景 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/DgjSzEVvcoi/"
+  },
+  "error_note": "Threads: publish-post を2回試行したが、いずれも実行中にサービス再起動で中断し、投稿の成否を確認できなかった（承認待ちは残っておらず、Threads検索にも該当投稿なし）。重複投稿を避けるため3回目は試行せず。Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT（12/02以降継続中の接続エラー）。Instagramは投稿済み（投稿一覧で確認）。"
 }
