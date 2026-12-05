@@ -11,5 +11,9 @@
     "threads": "宝石箱のような、小さな港。\n静岡・沼津の小舟ケ浜を、ドローンで空から。\n入り江に浮かぶ小舟と、透き通った海。\n\n📍小舟ケ浜（静岡県沼津市）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://youtu.be/QcWbFkHrGQs\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #小舟ケ浜",
     "facebook": "宝石箱のような、小さな港。\n静岡・沼津の小舟ケ浜を、ドローンで空から。\n入り江に浮かぶ小舟と、透き通った海。\n\n📍小舟ケ浜（静岡県沼津市）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://youtu.be/QcWbFkHrGQs\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #小舟ケ浜 #沼津 #静岡観光 #ドローン空撮 #絶景 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/Dgi_zZxPnsY/"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT（12/02以降継続中の接続エラー）。 Threads: 未投稿。2026-12-05 09:31 JST の承認カードが 10:39 JST にタイムアウトし実行されなかった。 Instagramは投稿済み（投稿一覧で確認）。"
 }
