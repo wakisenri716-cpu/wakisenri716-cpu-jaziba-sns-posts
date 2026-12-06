@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍百名ビーチ（沖縄県南城市）\n🎥 映像：K.O.D_Project\n\n#ジャジバ"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/stories/jaziba_trip/4045907652068177679"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT（12/02以降継続中の接続エラー）。Instagramは投稿済み。"
 }
