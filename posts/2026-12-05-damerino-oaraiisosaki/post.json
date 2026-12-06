@@ -11,5 +11,10 @@
     "threads": "波が打ち寄せる岩の上に立つ、神磯の鳥居。\n茨城・大洗磯前神社を、ドローンで空から。\n\n📍大洗磯前神社・神磯の鳥居（茨城県大洗町）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://youtu.be/f9qEa4ffS1w\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #大洗磯前神社",
     "facebook": "波が打ち寄せる岩の上に立つ、神磯の鳥居。\n茨城・大洗磯前神社を、ドローンで空から。\n\n📍大洗磯前神社・神磯の鳥居（茨城県大洗町）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://youtu.be/f9qEa4ffS1w\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #大洗磯前神社 #神磯の鳥居 #大洗 #茨城観光 #神社 #ドローン空撮 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/DgkCzghzCPP/",
+    "threads": "https://www.threads.com/@jaziba_trip/post/17958473136318058"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT（12/02以降継続中の接続エラー）。InstagramとThreadsは投稿済み。"
 }
