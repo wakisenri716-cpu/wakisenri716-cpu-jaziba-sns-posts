@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍守谷海水浴場（千葉県勝浦市）\n🎥 映像：ダメリノ空撮チャンネル\n\n#ジャジバ"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/stories/jaziba_trip/18082240763773438"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった（12/02以降継続中の接続エラー。再接続・権限確認が必要）。Threadsは captions.threads が空のため対象外。Instagramストーリーは画像のみで投稿（文面の焼き込みは編集ツールのフォントが日本語非対応のため不可）。"
 }
