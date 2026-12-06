@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍大洗磯前神社・神磯の鳥居（茨城県大洗町）\n🎥 映像：ダメリノ空撮チャンネル\n\n#ジャジバ"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/stories/jaziba_trip/17918145591592255"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT（12/02以降継続中の接続エラー）。Instagramは投稿済み。"
 }
