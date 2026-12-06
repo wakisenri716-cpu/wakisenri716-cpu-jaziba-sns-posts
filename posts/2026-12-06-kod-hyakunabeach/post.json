@@ -11,5 +11,10 @@
     "threads": "沖縄・南城市の百名ビーチ。\nおだやかな海と、白い砂浜が続きます。\n\n📍百名ビーチ（沖縄県南城市）\n🎥 映像：K.O.D_Project\nフル動画はこちら → https://youtu.be/4VXtlM8znbE\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #百名ビーチ",
     "facebook": "沖縄・南城市の百名ビーチ。\nおだやかな海と、白い砂浜が続きます。\n\n📍百名ビーチ（沖縄県南城市）\n🎥 映像：K.O.D_Project\nフル動画はこちら → https://youtu.be/4VXtlM8znbE\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #百名ビーチ #南城市 #沖縄観光 #沖縄 #ビーチ #絶景 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/Dgl86AtupKd/",
+    "threads": "https://www.threads.com/@jaziba_trip/post/18132640129848041"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT（12/02以降継続中の接続エラー）。InstagramとThreadsは投稿済み。"
 }
