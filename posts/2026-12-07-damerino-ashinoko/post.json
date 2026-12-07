@@ -11,5 +11,10 @@
     "threads": "山に囲まれた、静かな湖。\n神奈川・箱根の芦ノ湖を、ドローンで空から。\n\n📍芦ノ湖（神奈川県箱根町）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://www.youtube.com/watch?v=B0enIMvZiSE\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #芦ノ湖",
     "facebook": "山に囲まれた、静かな湖。\n神奈川・箱根の芦ノ湖を、ドローンで空から。\n\n📍芦ノ湖（神奈川県箱根町）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://www.youtube.com/watch?v=B0enIMvZiSE\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #芦ノ湖 #箱根 #神奈川観光 #ドローン空撮 #絶景 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/DgpKkJzs80H/",
+    "threads": "https://www.threads.com/@jaziba_trip/post/17991512343120879"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった（12/02以降継続中の接続エラー。再接続・権限確認が必要）。Instagramリール・Threadsは投稿済み。"
 }
