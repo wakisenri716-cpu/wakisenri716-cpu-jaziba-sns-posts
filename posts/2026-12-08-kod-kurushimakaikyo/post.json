@@ -11,5 +11,9 @@
     "threads": "青い空と、海をわたる大きな橋。\n愛媛・今治の来島海峡へ。\n\n📍来島海峡（愛媛県今治市）\n🎥 映像：K.O.D_Project\nフル動画はこちら → https://www.youtube.com/watch?v=p9VsyG-Rk5A\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #来島海峡",
     "facebook": "青い空と、海をわたる大きな橋。\n愛媛・今治の来島海峡へ。\n\n📍来島海峡（愛媛県今治市）\n🎥 映像：K.O.D_Project\nフル動画はこちら → https://www.youtube.com/watch?v=p9VsyG-Rk5A\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #来島海峡 #今治 #しまなみ海道 #愛媛観光 #絶景 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/Dgr2_nYzz4C/"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった（12/02以降継続中の接続エラー。再接続・権限確認が必要）。Instagramリールは投稿済み。Threadsは承認カードがタイムアウトし投稿されなかった（再投稿しない）。"
 }
