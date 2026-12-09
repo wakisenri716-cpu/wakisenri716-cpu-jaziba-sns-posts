@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍英虞湾（三重県志摩市）\n🎥 映像：空撮人ゴリ\n\n#ジャジバ"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/stories/jaziba_trip/18033447443876527"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった。Threadsは captions.threads が空のため対象外（仕様どおりスキップ）。Instagramストーリーは画像のみ投稿成功（日本語テキストオーバーレイ非対応）。"
 }
