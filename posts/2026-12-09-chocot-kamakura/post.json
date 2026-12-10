@@ -11,5 +11,9 @@
     "threads": "緑あふれる小道を、のんびり歩く。\n古都・鎌倉をめぐる旅。\n\n📍鎌倉（神奈川県鎌倉市）\n🎥 映像：ChocoT\nフル動画はこちら → https://www.youtube.com/watch?v=ZkPiDb2BFbk\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #鎌倉",
     "facebook": "緑あふれる小道を、のんびり歩く。\n古都・鎌倉をめぐる旅。\n\n📍鎌倉（神奈川県鎌倉市）\n🎥 映像：ChocoT\nフル動画はこちら → https://www.youtube.com/watch?v=ZkPiDb2BFbk\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #鎌倉 #鎌倉散歩 #神奈川観光 #古都 #国内旅行 #旅行好き"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/Dguz74Fu_A4/"
+  },
+  "error_note": "Threads: 投稿できず（承認が2026-12-10 00:20 JSTに期限切れとなり、投稿は確認できていない）。Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった。Instagramは投稿成功。"
 }
