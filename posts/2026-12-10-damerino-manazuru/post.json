@@ -11,5 +11,9 @@
     "threads": "相模湾に、ぐっとつき出た岬。\n神奈川・真鶴岬を、ドローンで空から。\n\n📍真鶴岬（神奈川県真鶴町）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://www.youtube.com/watch?v=zY64NmKDTI4\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #真鶴岬",
     "facebook": "相模湾に、ぐっとつき出た岬。\n神奈川・真鶴岬を、ドローンで空から。\n\n📍真鶴岬（神奈川県真鶴町）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://www.youtube.com/watch?v=zY64NmKDTI4\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #真鶴岬 #真鶴 #神奈川観光 #ドローン空撮 #絶景 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/Dgw_ioZPlfZ/"
+  },
+  "error_note": "Threads: 投稿できず（承認待ち中に実行セッションが消失し結果不明、承認ID connector-attempt-ed6881da8af2608ec3f890c95f37ad70283d75d3331fd43af1496fba5874efcd が保留中のため再投稿していない）。Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった。Instagramは投稿成功。"
 }
