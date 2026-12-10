@@ -11,5 +11,9 @@
     "threads": "岩の間を、幅広く流れ落ちる滝。\n「東洋のナイアガラ」とも呼ばれる鹿児島・曽木の滝へ。\n\n📍曽木の滝（鹿児島県伊佐市）\n🎥 映像：空飛ぶブルマ\nフル動画はこちら → https://www.youtube.com/watch?v=BFaOqDY0_C4\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #曽木の滝",
     "facebook": "岩の間を、幅広く流れ落ちる滝。\n「東洋のナイアガラ」とも呼ばれる鹿児島・曽木の滝へ。\n\n📍曽木の滝（鹿児島県伊佐市）\n🎥 映像：空飛ぶブルマ\nフル動画はこちら → https://www.youtube.com/watch?v=BFaOqDY0_C4\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #曽木の滝 #伊佐市 #鹿児島観光 #滝 #ドローン空撮 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/Dgu0AuMuT3J/"
+  },
+  "error_note": "Threads: 投稿できず（鎌倉Threads承認待ち・書き戻し未完了のためキューを止め、未実施）。Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった。Instagramは投稿成功。"
 }
