@@ -11,5 +11,9 @@
     "threads": "空に近い稜線と、どこまでも続く山並み。\n大分・くじゅう連山へ。\n\n📍くじゅう連山（大分県）\n🎥 映像：登山のヤマイロハTV\nフル動画はこちら → https://www.youtube.com/watch?v=m5Anq66L_S4\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #くじゅう連山",
     "facebook": "空に近い稜線と、どこまでも続く山並み。\n大分・くじゅう連山へ。\n\n📍くじゅう連山（大分県）\n🎥 映像：登山のヤマイロハTV\nフル動画はこちら → https://www.youtube.com/watch?v=m5Anq66L_S4\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #くじゅう連山 #九重 #大分観光 #登山 #山歩き #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/Dgw_nOVv9Z3/"
+  },
+  "error_note": "Threads: 未実施（真鶴岬のThreads承認が保留中のため、承認を重ねないよう見送り）。Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった。Instagramは投稿成功。"
 }
