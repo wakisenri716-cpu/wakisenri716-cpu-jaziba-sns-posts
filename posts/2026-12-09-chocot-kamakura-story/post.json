@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍鎌倉（神奈川県鎌倉市）\n🎥 映像：ChocoT\n\n#ジャジバ"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/stories/jaziba_trip/18019328303994925"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった。Threadsは captions.threads が空のため対象外（仕様どおりスキップ）。Instagramストーリーは画像のみ投稿成功（日本語テキストオーバーレイ非対応）。"
 }
