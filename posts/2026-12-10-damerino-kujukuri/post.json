@@ -11,5 +11,9 @@
     "threads": "太平洋にそって、どこまでも続く砂浜。\n千葉・九十九里を、ドローンで空から。\n\n📍九十九里浜（千葉県）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://www.youtube.com/watch?v=giJQDEfKXKE\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #九十九里",
     "facebook": "太平洋にそって、どこまでも続く砂浜。\n千葉・九十九里を、ドローンで空から。\n\n📍九十九里浜（千葉県）\n🎥 映像：ダメリノ空撮チャンネル\nフル動画はこちら → https://www.youtube.com/watch?v=giJQDEfKXKE\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #九十九里 #九十九里浜 #千葉観光 #房総 #ドローン空撮 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/Dgw_rD2vpjS/"
+  },
+  "error_note": "Threads: 未実施（真鶴岬のThreads承認が保留中のため、承認を重ねないよう見送り）。Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった。Instagramは投稿成功。"
 }
