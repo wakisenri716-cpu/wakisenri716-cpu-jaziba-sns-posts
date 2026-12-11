@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍海中道路（沖縄県うるま市）\n🎥 映像：K.O.D_Project\n\n#ジャジバ"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/stories/jaziba_trip/4049398186694901378"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった。Instagramは投稿成功。Threadsはcaptionsが空のためスキップ。"
 }
