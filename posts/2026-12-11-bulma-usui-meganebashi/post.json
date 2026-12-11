@@ -11,5 +11,9 @@
     "threads": "紅葉の山にかかる、レンガ造りのアーチ橋。\n群馬・碓氷第三橋梁（めがね橋）を、ドローンで空から。\n\n📍碓氷第三橋梁（群馬県安中市）\n🎥 映像：空飛ぶブルマ\nフル動画はこちら → https://www.youtube.com/watch?v=yt0AdeDWJjM\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #めがね橋",
     "facebook": "紅葉の山にかかる、レンガ造りのアーチ橋。\n群馬・碓氷第三橋梁（めがね橋）を、ドローンで空から。\n\n📍碓氷第三橋梁（群馬県安中市）\n🎥 映像：空飛ぶブルマ\nフル動画はこちら → https://www.youtube.com/watch?v=yt0AdeDWJjM\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #めがね橋 #碓氷第三橋梁 #安中市 #群馬観光 #ドローン空撮 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/DgytuArveUp/"
+  },
+  "error_note": "Threads: 投稿結果不明（publish-post実行中にサービスが再起動し、投稿一覧でも確認できなかったため再投稿していない）。Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった。Instagramは投稿成功。"
 }
