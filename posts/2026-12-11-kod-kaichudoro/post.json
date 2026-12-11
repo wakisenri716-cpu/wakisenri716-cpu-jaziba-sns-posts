@@ -11,5 +11,9 @@
     "threads": "青い海の上を、まっすぐのびる一本道。\n沖縄・うるま市の海中道路へ。\n\n📍海中道路（沖縄県うるま市）\n🎥 映像：K.O.D_Project\nフル動画はこちら → https://www.youtube.com/watch?v=siILXcI7ZsI\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #海中道路",
     "facebook": "青い海の上を、まっすぐのびる一本道。\n沖縄・うるま市の海中道路へ。\n\n📍海中道路（沖縄県うるま市）\n🎥 映像：K.O.D_Project\nフル動画はこちら → https://www.youtube.com/watch?v=siILXcI7ZsI\n\n旅の行き先探しは、観光専用SNS「ジャジバ」で。\nhttps://jaziba.jp\n\n#ジャジバ #海中道路 #うるま市 #沖縄観光 #沖縄ドライブ #絶景 #国内旅行"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/reel/DgyWeUVvem1/"
+  },
+  "error_note": "Threads: 投稿結果不明（publish-post実行中にサービスが再起動し、投稿一覧でも確認できなかったため再投稿していない）。Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった。Instagramは投稿成功。"
 }
