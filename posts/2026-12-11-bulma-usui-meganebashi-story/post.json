@@ -9,5 +9,9 @@
     "threads": "",
     "facebook": "📍碓氷第三橋梁（群馬県安中市）\n🎥 映像：空飛ぶブルマ\n\n#ジャジバ"
   },
-  "status": "pending"
+  "status": "error",
+  "posted_links": {
+    "instagram": "https://www.instagram.com/stories/jaziba_trip/4049500324892724531"
+  },
+  "error_note": "Facebook: 投稿できず。facebook-cli pages list が INVALID_VIEWER_CONTEXT を返し、Jazibaのページを特定できなかった。Instagramは投稿成功。Threadsはcaptionが空のためスキップ。"
 }
